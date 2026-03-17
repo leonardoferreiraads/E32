@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="E32"
+            android:textColor="#3A0CA3"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rede de ajuda social"
+            android:textColor="#3A0CA3"
+            android:textSize="16sp"
+            android:layout_marginBottom="40dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_button"
+            android:elevation="8dp"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnPedidos"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Pedidos de Ajuda"
+                android:textSize="18sp"
+                android:textColor="#3A0CA3"
+                android:background="@android:color/transparent"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_button"
+            android:elevation="8dp"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnAjudar"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Quero Ajudar"
+                android:textSize="18sp"
+                android:textColor="#3A0CA3"
+                android:background="@android:color/transparent"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_button"
+            android:elevation="8dp"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnServicos"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Serviços Sociais"
+                android:textSize="18sp"
+                android:textColor="#3A0CA3"
+                android:background="@android:color/transparent"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_button"
+            android:elevation="8dp">
+
+            <Button
+                android:id="@+id/btnEmergencia"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Emergência"
+                android:textSize="18sp"
+                android:textColor="#E63946"
+                android:background="@android:color/transparent"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
